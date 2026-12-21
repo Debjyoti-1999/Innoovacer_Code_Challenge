@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "member_id": "SYN-M-492026",
+   "code": "FLU",
+   "service_date": "2026-10-28",
+   "received_date": "2026-11-28",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-866634",
+   "code": "FLU",
+   "service_date": "2026-11-20",
+   "received_date": "2026-11-29",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-881369",
+   "code": "EED",
+   "service_date": "2026-12-13",
+   "received_date": "2026-12-16",
+   "note": "closes_gap"
+  },
+  {
+   "member_id": "SYN-M-821336",
+   "code": "FLU",
+   "service_date": "2026-11-15",
+   "received_date": "2026-11-29",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-705816",
+   "code": "FLU",
+   "service_date": "2026-10-15",
+   "received_date": "2026-12-08",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-442220",
+   "code": "EED",
+   "service_date": "2026-12-14",
+   "received_date": "2026-12-16",
+   "note": "closes_gap"
+  },
+  {
+   "member_id": "SYN-M-904989",
+   "code": "COL-E",
+   "service_date": "2026-12-12",
+   "received_date": "2026-12-15",
+   "note": "closes_gap"
+  },
+  {
+   "member_id": "SYN-M-244042",
+   "code": "EED",
+   "service_date": "2026-12-12",
+   "received_date": "2026-12-15",
+   "note": "closes_gap"
+  }
+ ]
+}
