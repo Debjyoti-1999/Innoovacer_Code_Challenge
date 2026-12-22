@@ -21,7 +21,7 @@ Tenant comes from the `X-Tenant-ID` header (if not then falls back to `DEFAULT_T
 Base URL (use `http://localhost:8080` when running locally):
 
 ```powershell
-$URL = "https://innoovacer-code-challenge.onrender.com"
+$URL = "https://innoovacer-code-challenge-1.onrender.com"
 ```
 
 > **Windows PowerShell:** use `curl.exe`, not `curl` (which is an alias for `Invoke-WebRequest`).
